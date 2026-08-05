@@ -1,0 +1,9 @@
+.kaggle/
+kaggle.json
+outputs/
+# Downloaded validation datasets (not the data/ Python package)
+data/mall/
+data/ucsd/
+/content/
+__pycache__/
+*.py[cod]
